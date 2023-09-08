@@ -3,3 +3,4 @@
 
 ![diagramadeclasespedidosrestaurant1](https://github.com/tob13cr/pedidosRestaurant/assets/130011992/ca13fd6a-ee17-472c-997c-d69f1d2f4313)
 
+![diagramadeclasespedidosrestaurant2](https://github.com/tob13cr/pedidosRestaurant/assets/130011992/efc73182-8728-4613-af14-04e7375f9a10)
